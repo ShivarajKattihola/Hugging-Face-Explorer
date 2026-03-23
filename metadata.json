@@ -1,0 +1,5 @@
+{
+  "name": "Hugging Face Explorer",
+  "description": "An interactive educational guide to understanding Hugging Face, its Model Hub, and Spaces for AI students.",
+  "requestFramePermissions": []
+}
